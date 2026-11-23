@@ -290,7 +290,7 @@ class AIService
                     $content = $result['choices'][0]['message']['content'] ?? '';
                 }
 
-                if ($content === '') {
+                if (empty($content)) {
                     throw new Exception("Respuesta exitosa de {$this->proveedor} pero contenido vacío o formato inválido.");
                 }
 
